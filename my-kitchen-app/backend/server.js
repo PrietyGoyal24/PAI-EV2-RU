@@ -4,7 +4,7 @@ const cors = require('cors');
 const connectDB = require('./config/db');
 
 const authRoutes = require('./routes/authRoutes');
-const mealRoutes = require('./routes/mealRoutes');
+const mealRoutes = require('./mealRoutes');
 
 const app = express();
 

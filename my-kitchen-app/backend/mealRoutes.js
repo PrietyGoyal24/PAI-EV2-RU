@@ -1,6 +1,6 @@
 const express = require('express');
-const auth = require('../middleware/authMiddleware');
-const Favorite = require('../models/Favorite');
+const auth = require('./middleware/authMiddleware');
+const Favorite = require('./models/Favorite');
 
 const router = express.Router();
 
